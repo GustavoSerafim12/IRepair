@@ -1,4 +1,5 @@
-import { Body, Banner, Input } from "./components/body";
+import { Body, Banner } from "./components/body";
+import { Input, Button_Input } from "./components/input";
 
 export function App() {
   return (
@@ -6,9 +7,10 @@ export function App() {
       <Body>
         <Banner />
           <div className="flex items-center justify-center">
-            <Input escrita="texto1"/>
-            <Input escrita="texto2"/>
-            <Input escrita="texto3"/>
+            <Input escrita="Nome do cliente:"/>
+            <Input escrita="Modelo:"/>
+            <Input escrita="Defeito:"/>
+            <Button_Input/>
           </div>
       </Body>
     </h1>
