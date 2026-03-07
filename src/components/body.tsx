@@ -4,7 +4,7 @@ type BodyProps = { children: ReactNode};
 
 export function Body({children}: BodyProps) {
     return (
-        <div className="h-screen w-full bg-purple-400">
+        <div className="min-h-screen w-full bg-purple-400 flex flex-col">
             {children}
         </div>
     );

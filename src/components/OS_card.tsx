@@ -1,12 +1,20 @@
-export function OS_Card({nome, modelo, defeito, is_done}: {nome:string, modelo:string, defeito:string, is_done:boolean}){
+interface OS_Card {
+  nome: string;
+  defeito: string;
+  modelo: string;
+  is_done: boolean;
+}
+
+
+export function OS_Card({Carta}: {Carta: OS_Card}){
     return(
     <div className={`h-100 w-80 my-10 mx-5 inline-block rounded-2xl bg-purple-200
-    ${is_done ? 'opacity-20' : 'opacity-100'} text-center text-3xl`}>
+    ${Carta.is_done ? 'opacity-20' : 'opacity-100'} text-center text-3xl`}>
         <Text escrita="OS"/>
-        <Text escrita={nome}/>
-        <Text escrita={defeito}/>
-        <Text escrita={modelo}/>
-        <Button_Card is_active = {is_done}/>
+        <Text escrita={Carta.nome}/>
+        <Text escrita={Carta.defeito}/>
+        <Text escrita={Carta.modelo}/>
+        <Button_Card is_active = {Carta.is_done}/>
     </div>
     );
 }
