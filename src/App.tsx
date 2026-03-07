@@ -16,10 +16,12 @@ export function App() {
   const[nome, setNome] = useState("");
   const[modelo, setModelo] = useState("");
   const[defeito, setDefeito] = useState("");
+  const[is_done, setIsDone] = useState(false);
 
   const[cards, setCards] = useState<OS_Card[]>([]);
 
-  function criarCard(){
+
+ function criarCard(){
     if(!nome.trim() || !modelo.trim() || !defeito.trim()) return;
 
     const novoCard: OS_Card = {
@@ -34,6 +36,7 @@ export function App() {
     setNome("");
     setModelo("");
     setDefeito("");
+    setIsDone(!is_done);
   }
 
   return (
