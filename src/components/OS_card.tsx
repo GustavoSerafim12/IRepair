@@ -32,7 +32,7 @@ function Text({escrita}: {escrita:string}){
 
 export function Button_Card({is_active, onClick}: {is_active:boolean; onClick: () => void}){
     return(
-        <button onClick={onClick} className={`${is_active ? "bg-red-400 hover:bg-red-600" : "bg-green-400 hover:bg-green-700" }
+        <button onClick={onClick} className={`${is_active ? "bg-red-400 hover:bg-red-700" : "bg-green-400 hover:bg-green-700" }
                                                  h-20 w-20 rounded-2x`}>
             {is_active ? '❌' : '✅'}
         </button>
